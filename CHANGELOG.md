@@ -12,6 +12,8 @@
   end-to-end Stripe fulfillment are independently verified.
 - Bound provenance language to explicitly recorded data and mark historical
   benchmark/capability reports as non-validating archives.
+- Stop suggesting `pip install quantaoptima`: the name is not registered on PyPI,
+  so install from the GitHub Release wheel. The missing-SciPy error now names SciPy.
 - Align Enterprise metadata with the built-in-objectives-only MCP surface.
 
 ## 0.4.0 — 2026-09-08

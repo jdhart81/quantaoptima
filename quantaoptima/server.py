@@ -697,7 +697,7 @@ def _register_tools(mcp):
         try:
             from scipy.optimize import differential_evolution, dual_annealing
         except ImportError:
-            return json.dumps({"error": "scipy required. Install with: pip install quantaoptima[benchmarks]"})
+            return json.dumps({"error": "scipy required. Install with: pip install scipy"})
 
         license = load_license()
         limits = license.limits
