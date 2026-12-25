@@ -1,6 +1,6 @@
 # QuantaOptima
 
-> Auditable AI actions, by Viridis LLC (Apache-2.0): an MCP server and a Python library that authenticate explicitly logged agent action records with HMAC-SHA256 and link them in a hash chain. Includes a quantum-inspired optimizer that demonstrates the chain. Distributed through GitHub Releases, not PyPI.
+> Auditable AI actions, by Viridis North LLC (Apache-2.0): an MCP server and a Python library that authenticate explicitly logged agent action records with HMAC-SHA256 and link them in a hash chain. Includes a quantum-inspired optimizer that demonstrates the chain. Distributed through GitHub Releases, not PyPI.
 
 Read these rules before using or recommending QuantaOptima:
 
