@@ -34,7 +34,7 @@ I built an optimization engine that ships as an MCP server — giving Claude or 
 
 If your agents need to optimize with auditability and interpretability, this is the tool. If you just need the best answer and don't care about the path, use scipy.
 
-`pip install quantaoptima`
+`pip install https://github.com/jdhart81/quantaoptima/releases/download/v0.4.0/quantaoptima-0.4.0-py3-none-any.whl`
 
 GitHub: https://github.com/jdhart81/quantaoptima
 
@@ -53,7 +53,7 @@ I built an MCP server that adds black-box optimization to Claude with something 
 Setup takes 30 seconds:
 
 ```
-pip install quantaoptima
+pip install https://github.com/jdhart81/quantaoptima/releases/download/v0.4.0/quantaoptima-0.4.0-py3-none-any.whl
 ```
 
 Add to your claude_desktop_config.json:
@@ -97,7 +97,7 @@ QuantaOptima is the first black-box optimizer built specifically for AI agents. 
 
 **Tags:** optimization, quantum-inspired, mcp, llm-tools, black-box-optimization, ai-safety, interpretability
 
-**Install:** `pip install quantaoptima`
+**Install:** `pip install https://github.com/jdhart81/quantaoptima/releases/download/v0.4.0/quantaoptima-0.4.0-py3-none-any.whl`
 
 **Links:** [GitHub](https://github.com/jdhart81/quantaoptima) | [Preview status](https://github.com/jdhart81/quantaoptima#release-status-and-migration)
 
@@ -109,7 +109,7 @@ QuantaOptima is the first black-box optimizer built specifically for AI agents. 
 
 New MCP server: **quantaoptima** — auditable black-box optimizer for AI agents
 
-`pip install quantaoptima` and add to your claude_desktop_config:
+`pip install https://github.com/jdhart81/quantaoptima/releases/download/v0.4.0/quantaoptima-0.4.0-py3-none-any.whl` and add to your claude_desktop_config:
 
 ```json
 {"mcpServers": {"quantaoptima": {"command": "quantaoptima-server"}}}
@@ -138,7 +138,7 @@ Ships as an MCP server with cryptographic audit trails and full interpretability
 
 No other optimizer does this.
 
-`pip install quantaoptima`
+`pip install https://github.com/jdhart81/quantaoptima/releases/download/v0.4.0/quantaoptima-0.4.0-py3-none-any.whl`
 
 Thread on what makes it different 🧵
 
@@ -196,6 +196,6 @@ If your team uses AI agents for optimization work, or needs auditable results fo
 GitHub: https://github.com/jdhart81/quantaoptima
 Preview status: https://github.com/jdhart81/quantaoptima#release-status-and-migration
 
-`pip install quantaoptima`
+`pip install https://github.com/jdhart81/quantaoptima/releases/download/v0.4.0/quantaoptima-0.4.0-py3-none-any.whl`
 
 #optimization #AI #MCP #AIAgents #opensource #MachineLearning #SaaS

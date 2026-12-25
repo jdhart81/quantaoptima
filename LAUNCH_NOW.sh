@@ -89,7 +89,7 @@ gh release create v0.2.0 dist/* \
 
 ### Install
 \`\`\`
-pip install quantaoptima
+pip install https://github.com/jdhart81/quantaoptima/releases/download/v0.4.0/quantaoptima-0.4.0-py3-none-any.whl
 \`\`\`
 
 ### Historical Pro preview (sales disabled)
